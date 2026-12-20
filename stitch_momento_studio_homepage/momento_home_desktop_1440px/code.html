@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOMENTO — Photography &amp; Videography Studio, Sri Lanka</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#F4EDE8',
+        'surface-subtle': '#E8E1DC',
+        'on-surface': '#1A1714',
+        'on-surface-muted': '#5C554F',
+        'divider': '#D9D0C8',
+        'brand-orange': '#FF5E2B',
+        'on-brand-orange': '#1A1714',
+        'on-media': '#F4EDE8',
+        'media-scrim': '#1A1714',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        '4xl': '96px',
+        '5xl': '128px',
+        'page-margin-desktop': '64px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'wordmark': ['"Anton"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['68px', { lineHeight: '72px', letterSpacing: '-1px', fontWeight: '300' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '300' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '300' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '300' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'wordmark': ['24px', { lineHeight: '24px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-brand-orange selection:text-on-brand-orange">
+  <div class="min-h-[1024px] w-full flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Sticky Header -->
+    <header id="site-header" class="sticky top-0 z-40 bg-surface text-on-surface border-b border-divider">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop h-[84px] flex items-center justify-between">
+        <a href="#top" class="font-wordmark text-wordmark uppercase tracking-wider hover:opacity-80 transition-opacity duration-state-change">
+          <span data-design-text-token="wordmark">MOMENTO</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex items-center gap-2xl">
+          <a href="#about" class="font-body text-body-md hover:opacity-70 transition-opacity duration-state-change">
+            <span data-design-text-token="body-md">About</span>
+          </a>
+          <a href="#services" class="font-body text-body-md hover:opacity-70 transition-opacity duration-state-change">
+            <span data-design-text-token="body-md">Services</span>
+          </a>
+          <a href="#contact" class="font-body text-body-md hover:opacity-70 transition-opacity duration-state-change">
+            <span data-design-text-token="body-md">Contact</span>
+          </a>
+          <a href="#enquire" id="header-enquire" class="font-body text-body-md border-b border-current pb-xs hover:opacity-70 transition-opacity duration-state-change">
+            <span data-design-text-token="body-md">Enquire →</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- 2. Hero: quiet typographic hero with MOMENTO logo -->
+      <section class="w-full bg-surface text-on-surface border-b border-divider">
+        <div class="max-w-[1440px] mx-auto px-page-margin-desktop pt-5xl pb-3xl min-h-[737px] flex flex-col justify-end gap-3xl" data-stitch-vh="min-h-[737px]===min-h-[72vh]">
+          <div>
+            <img src="images/image_1.png" alt="MOMENTO studio logo" class="w-32 h-32 object-cover rounded-none">
+          </div>
+
+          <div class="flex items-end justify-between gap-2xl">
+            <div class="max-w-3xl flex flex-col gap-md">
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">Something to remember it by.</h1>
+              <p class="font-body text-body-md text-on-surface-muted">
+                <span data-design-text-token="body-md">Weddings, portraits &amp; brand films · Sri Lanka</span>
+              </p>
+            </div>
+
+            <a href="#about" class="font-label text-label-sm uppercase text-on-surface-muted hover:text-on-surface transition-opacity duration-state-change pb-xs">
+              <span data-design-text-token="label-sm">Scroll</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Statement: off-centre editorial statement with wide margins -->
+      <section id="about" class="max-w-[1440px] mx-auto px-page-margin-desktop py-5xl">
+        <div class="grid grid-cols-12 gap-x-xl">
+          <div class="col-span-3 pt-sm">
+            <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">The studio</span>
+          </div>
+          <div class="col-span-8 col-start-4">
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-pretty">We photograph and film the days that matter, quietly and honestly, so you have something true to hold onto long after.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Services: three equal columns split by thin vertical lines -->
+      <section id="services" class="max-w-[1440px] mx-auto px-page-margin-desktop pt-3xl pb-5xl border-t border-divider">
+        <div class="mb-2xl">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">Services</span>
+        </div>
+
+        <div class="grid grid-cols-3 border-t border-b border-divider divide-x divide-divider">
+          <div class="py-2xl pr-2xl flex flex-col justify-between gap-2xl">
+            <div class="flex flex-col gap-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted tabular-nums">01</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Weddings</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Quiet documentary coverage of multi-day celebrations across Sri Lanka, told with natural light and unhurried pacing.
+              </p>
+            </div>
+            <div>
+              <a href="#services" class="inline-flex items-center font-body text-body-md text-on-surface hover:opacity-70 transition-opacity duration-state-change">
+                <span data-design-text-token="body-md">Details →</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="py-2xl px-2xl flex flex-col justify-between gap-2xl">
+            <div class="flex flex-col gap-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted tabular-nums">02</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Portraits</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Intimate editorial sittings for couples, families, and creatives—photographed on digital and 35mm film in spaces that feel yours.
+              </p>
+            </div>
+            <div>
+              <a href="#services" class="inline-flex items-center font-body text-body-md text-on-surface hover:opacity-70 transition-opacity duration-state-change">
+                <span data-design-text-token="body-md">Details →</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="py-2xl pl-2xl flex flex-col justify-between gap-2xl">
+            <div class="flex flex-col gap-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted tabular-nums">03</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Brand Films</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Tactile visual storytelling for boutique hotels, architects, and independent makers rooted in place and craft.
+              </p>
+            </div>
+            <div>
+              <a href="#services" class="inline-flex items-center font-body text-body-md text-on-surface hover:opacity-70 transition-opacity duration-state-change">
+                <span data-design-text-token="body-md">Details →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-2xl flex justify-start">
+          <a href="#services" class="inline-flex items-center font-body text-body-md text-on-surface border-b border-on-surface pb-xs hover:opacity-70 transition-opacity duration-state-change">
+            <span data-design-text-token="body-md">Services &amp; pricing →</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Closing Call-to-Action Band (Brand Orange #FF5E2B) -->
+      <section id="enquire" class="w-full bg-brand-orange text-on-brand-orange">
+        <div class="max-w-[1440px] mx-auto px-page-margin-desktop py-4xl flex items-end justify-between gap-2xl">
+          <div class="max-w-2xl flex flex-col gap-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-brand-orange">2026 &amp; 2027 Commissions</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-brand-orange text-balance">
+              Planning a wedding, portrait sitting, or brand film in Sri Lanka?
+            </h2>
+          </div>
+
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-3 bg-on-surface text-surface px-xl py-md rounded-none border border-on-surface hover:bg-surface hover:text-on-surface transition-colors duration-state-change shrink-0">
+            <span data-design-text-token="body-md" class="font-body text-body-md">Enquire →</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Editorial Footer -->
+    <footer id="contact" class="bg-surface text-on-surface border-t border-divider">
+      <div class="max-w-[1440px] mx-auto px-page-margin-desktop py-2xl flex items-center justify-between">
+        <div class="flex items-center gap-xl">
+          <span data-design-text-token="wordmark" class="font-wordmark text-wordmark uppercase">MOMENTO</span>
+          
+        </div>
+        <div class="flex items-center gap-2xl">
+          
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">© 2026 MOMENTO</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
